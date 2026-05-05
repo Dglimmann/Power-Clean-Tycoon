@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: 285976fe8f9194a24aea0c0018c6bf6e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8494086629916769451
+    second: dirt_car_0
+  - first:
+      213: 4365451190846225133
+    second: dirt_car_1
+  - first:
+      213: 3846087058644194450
+    second: dirt_car_2
+  - first:
+      213: 6050965022401524387
+    second: dirt_car_3
+  - first:
+      213: -920195324727492039
+    second: dirt_car_4
+  - first:
+      213: 2686541359151768344
+    second: dirt_car_5
+  - first:
+      213: 1572232336111499720
+    second: dirt_car_6
+  - first:
+      213: -3322926552661730400
+    second: dirt_car_7
+  - first:
+      213: -4690337973460333173
+    second: dirt_car_8
+  - first:
+      213: -2203621931705312673
+    second: dirt_car_9
+  - first:
+      213: -5787353709563443416
+    second: dirt_car_10
+  - first:
+      213: 2713857839028824620
+    second: dirt_car_11
+  - first:
+      213: 7013126600668497915
+    second: dirt_car_12
+  - first:
+      213: -6057397493163912976
+    second: dirt_car_13
+  - first:
+      213: 763072150345590161
+    second: dirt_car_14
+  - first:
+      213: -5174778065653362436
+    second: dirt_car_15
+  - first:
+      213: -8908839376752802942
+    second: dirt_car_16
+  - first:
+      213: 6672783759269640529
+    second: dirt_car_17
+  - first:
+      213: 158317156543490639
+    second: dirt_car_18
+  - first:
+      213: 1579293306686620169
+    second: dirt_car_19
+  - first:
+      213: -7306115441521770660
+    second: dirt_car_20
+  - first:
+      213: 6835010360754837213
+    second: dirt_car_21
+  - first:
+      213: -106670490817660591
+    second: dirt_car_22
+  - first:
+      213: 1507738825980567335
+    second: dirt_car_23
+  - first:
+      213: -1766542270410513340
+    second: dirt_car_24
+  - first:
+      213: -8138645196045021748
+    second: dirt_car_25
+  - first:
+      213: 2881981028564541374
+    second: dirt_car_26
+  - first:
+      213: -5849615088300565218
+    second: dirt_car_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dirt_car_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 154
+        width: 742
+        height: 632
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac759b49ce01e570800000000000000
+      internalID: 8494086629916769451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_1
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 766
+        width: 42
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deaf1ba9ab2359c30800000000000000
+      internalID: 4365451190846225133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_2
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 173
+        width: 161
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294d6b96dcb006530800000000000000
+      internalID: 3846087058644194450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_3
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 195
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a27e84e0a859f350800000000000000
+      internalID: 6050965022401524387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_4
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 180
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93284a14a3fca33f0800000000000000
+      internalID: -920195324727492039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_5
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 185
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813e2aad123884520800000000000000
+      internalID: 2686541359151768344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_6
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 192
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9fe4acaf0b1d510800000000000000
+      internalID: 1572232336111499720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_7
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 168
+        width: 82
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab52ede7e792e1d0800000000000000
+      internalID: -3322926552661730400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_8
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 183
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d0f5fa67298eeb0800000000000000
+      internalID: -4690337973460333173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_9
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 184
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ad17547892b61e0800000000000000
+      internalID: -2203621931705312673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_10
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 173
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8278eefb6703fafa0800000000000000
+      internalID: -5787353709563443416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_11
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 181
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ae832735f89a520800000000000000
+      internalID: 2713857839028824620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_12
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 180
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf740b57c71a35160800000000000000
+      internalID: 7013126600668497915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_13
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 182
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f09f9cc21dcfeba0800000000000000
+      internalID: -6057397493163912976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_14
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 180
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195a75be31af69a00800000000000000
+      internalID: 763072150345590161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_15
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 173
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf09f3534ce7f28b0800000000000000
+      internalID: -5174778065653362436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_16
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 174
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28303a3b9c17d5480800000000000000
+      internalID: -8908839376752802942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_17
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 170
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1593342a97d7a9c50800000000000000
+      internalID: 6672783759269640529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_18
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 170
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4aef957d94723200800000000000000
+      internalID: 158317156543490639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_19
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 169
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902453d15e6cae510800000000000000
+      internalID: 1579293306686620169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_20
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 171
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f391427b67b9a90800000000000000
+      internalID: -7306115441521770660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_21
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 167
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd618eca5b5dade50800000000000000
+      internalID: 6835010360754837213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_22
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 171
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159fbc6f0c7058ef0800000000000000
+      internalID: -106670490817660591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_23
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 169
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fd2a059709ce410800000000000000
+      internalID: 1507738825980567335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_24
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 173
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44428732a2bfb77e0800000000000000
+      internalID: -1766542270410513340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_25
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 173
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd0cc88059bd0f80800000000000000
+      internalID: -8138645196045021748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_26
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 173
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf1101e97adef720800000000000000
+      internalID: 2881981028564541374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dirt_car_27
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 166
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d541dd11ef1dea0800000000000000
+      internalID: -5849615088300565218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dirt_car_0: 8494086629916769451
+      dirt_car_1: 4365451190846225133
+      dirt_car_10: -5787353709563443416
+      dirt_car_11: 2713857839028824620
+      dirt_car_12: 7013126600668497915
+      dirt_car_13: -6057397493163912976
+      dirt_car_14: 763072150345590161
+      dirt_car_15: -5174778065653362436
+      dirt_car_16: -8908839376752802942
+      dirt_car_17: 6672783759269640529
+      dirt_car_18: 158317156543490639
+      dirt_car_19: 1579293306686620169
+      dirt_car_2: 3846087058644194450
+      dirt_car_20: -7306115441521770660
+      dirt_car_21: 6835010360754837213
+      dirt_car_22: -106670490817660591
+      dirt_car_23: 1507738825980567335
+      dirt_car_24: -1766542270410513340
+      dirt_car_25: -8138645196045021748
+      dirt_car_26: 2881981028564541374
+      dirt_car_27: -5849615088300565218
+      dirt_car_3: 6050965022401524387
+      dirt_car_4: -920195324727492039
+      dirt_car_5: 2686541359151768344
+      dirt_car_6: 1572232336111499720
+      dirt_car_7: -3322926552661730400
+      dirt_car_8: -4690337973460333173
+      dirt_car_9: -2203621931705312673
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
