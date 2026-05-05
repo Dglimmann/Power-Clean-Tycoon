@@ -13,12 +13,16 @@ public class RevealMaskPainter : MonoBehaviour
 
     [Header("Valid Area")]
     [SerializeField] private float alphaThreshold = 0.1f;
+    [SerializeField] private float dirtThreshold = 0.1f;
 
     private Texture2D maskTexture;
+    [SerializeField] private Texture2D dirtTexture;
     private Rect spriteRect;
     private Bounds spriteBounds;
 
     private bool[] validPixels;
+    private bool[] paintablePixels;
+    private float[] progressWeights;
 
     private float totalCleanValue;
 
@@ -61,10 +65,19 @@ public class RevealMaskPainter : MonoBehaviour
                 int sourceY = Mathf.FloorToInt(spriteRect.y + v * spriteRect.height);
 
                 Color sourcePixel = sourceTexture.GetPixel(sourceX, sourceY);
+                Color dirtPixel = dirtTexture.GetPixel(sourceX, sourceY);
 
                 int index = y * textureSize + x;
 
-                bool isValid = sourcePixel.a > alphaThreshold;
+                float difference = 
+                Mathf.Abs(sourcePixel.r - dirtPixel.r) +
+                Mathf.Abs(sourcePixel.g - dirtPixel.g) +
+                Mathf.Abs(sourcePixel.b - dirtPixel.b);
+
+                bool isDirtPixel = difference > dirtThreshold;
+                bool isObjectPixel = sourcePixel.a > alphaThreshold;
+                bool isValid = isDirtPixel && isObjectPixel;
+
                 validPixels[index] = isValid;
 
                 if (isValid)
@@ -88,6 +101,8 @@ public class RevealMaskPainter : MonoBehaviour
 
         totalCleanValue = 0f;
         CleanPercent = 0f;
+
+        Debug.Log($"Total dirty valid pixels: {totalPixelCount}");
     }
 
     public void PaintWorldPosition(Vector2 worldPos, float movementFactor)
@@ -145,7 +160,7 @@ public class RevealMaskPainter : MonoBehaviour
                     continue;
 
                 float pixelDelta = after - before;
-                totalCleanValue += pixelDelta;
+                totalCleanValue += pixelDelta * progressWeights[index];
 
                 maskTexture.SetPixel(px, py, new Color(after, after, after, 1f));
                 changedAnyPixel = true;
