@@ -20,13 +20,13 @@ public class RevealMaskPainter : MonoBehaviour
     private Rect spriteRect;
     private Bounds spriteBounds;
 
-    private bool[] validPixels;
+    //private bool[] validPixels;
     private bool[] paintablePixels;
     private float[] progressWeights;
 
     private float totalCleanValue;
 
-    private int totalPixelCount;
+    //private int totalPixelCount;
 
     public float CleanPercent { get; private set; }
 
