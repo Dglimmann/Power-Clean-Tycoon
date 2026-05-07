@@ -12,7 +12,9 @@ public class SwipeCleaner : MonoBehaviour
     [SerializeField] private float maxFactor = 0.25f;
     private bool isPointerDown;
     private bool hasLastWorldPosition;
+    private bool hasPreviousWorldPosition;
     private Vector3 lastWorldPosition;
+    private Vector3 previousWorldPosition;
 
     private void Update()
     {
@@ -21,19 +23,30 @@ public class SwipeCleaner : MonoBehaviour
     }
     private void SwipeLogic(Vector3 worldPos)
     {
+
         if (!hasLastWorldPosition)
         {
             lastWorldPosition = worldPos;
             hasLastWorldPosition = true;
             return;
         }
+        if (!hasPreviousWorldPosition)
+        {
+            previousWorldPosition = lastWorldPosition;
+            lastWorldPosition = worldPos;
+            hasPreviousWorldPosition = true;
+            return;
+        }
         float distance = Vector3.Distance(lastWorldPosition, worldPos);
         float rawFactor = Mathf.InverseLerp(minMoveDistance, goodMoveDistance, distance);
         float movementFactor = Mathf.SmoothStep(0f, maxFactor, rawFactor);
 
+        Vector3 m1 = (previousWorldPosition + lastWorldPosition) * 0.5f;
+        Vector3 m2 = (lastWorldPosition + worldPos) * 0.5f;
+
         float before = painter.CleanPercent;
 
-        PaintBetween(lastWorldPosition, worldPos, movementFactor);
+        PaintBetween(m1, m2, movementFactor);
 
         float after = painter.CleanPercent;
         float progressDelta = after - before;
@@ -42,6 +55,8 @@ public class SwipeCleaner : MonoBehaviour
         {
             gameManager.OnCleaningProgress(progressDelta, after);
         }
+        
+        previousWorldPosition = lastWorldPosition;
         lastWorldPosition = worldPos;
     }
 
@@ -53,11 +68,13 @@ public class SwipeCleaner : MonoBehaviour
         {
             isPointerDown = true;
             hasLastWorldPosition = false; // Reset last paint position when starting a new swipe
+            hasPreviousWorldPosition = false;
         }
         if (Mouse.current.leftButton.wasReleasedThisFrame)
         {
             isPointerDown = false;
             hasLastWorldPosition = false; // Reset last paint position when ending swipe
+            hasPreviousWorldPosition = false;
         }
         if (isPointerDown)
         {
@@ -76,11 +93,13 @@ public class SwipeCleaner : MonoBehaviour
         {
             isPointerDown = true;
             hasLastWorldPosition = false; // Reset last paint position when starting a new swipe
+            hasPreviousWorldPosition = false;
         }
         if (Touchscreen.current.primaryTouch.press.wasReleasedThisFrame)
         {
             isPointerDown = false;
             hasLastWorldPosition = false; // Reset last paint position when ending swipe
+            hasPreviousWorldPosition = false;
         }
         if (Touchscreen.current.primaryTouch.press.isPressed)
         {

@@ -148,6 +148,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf4afb0b1ed84cf7895d52322b57a8a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeManager
+  BaseBrushSize: 0.08
+  BaseBrushStrength: 1
+  BrushSizeIncrement: 0.02
+  BrushStrengthIncrement: 0.25
+  Price: 0
 --- !u!4 &68329906
 Transform:
   m_ObjectHideFlags: 0
@@ -242,9 +247,9 @@ MonoBehaviour:
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
   m_Interactable: 0
-  m_TargetGraphic: {fileID: 1600456334}
+  m_TargetGraphic: {fileID: 0}
   m_FillRect: {fileID: 1791343545}
-  m_HandleRect: {fileID: 1600456333}
+  m_HandleRect: {fileID: 0}
   m_Direction: 0
   m_MinValue: 0
   m_MaxValue: 1
@@ -773,7 +778,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 823890846}
         m_TargetAssemblyTypeName: UIController, Assembly-CSharp
         m_MethodName: CloseShop
         m_Mode: 1
@@ -903,8 +908,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9228b2b276dbb4ad0bc22187152fa2bf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIController
-  shopPanel: {fileID: 0}
-  greyShopPanel: {fileID: 0}
+  shopPanel: {fileID: 909157269}
+  greyShopPanel: {fileID: 927160183}
+  moneyText: {fileID: 869604530}
+  progressText: {fileID: 1091414503}
+  levelCompletePanel: {fileID: 1155892580}
 --- !u!1 &824750211
 GameObject:
   m_ObjectHideFlags: 0
@@ -934,10 +942,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef3ee32aa44304c49958304bbf066e9b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  moneyText: {fileID: 0}
-  progressText: {fileID: 0}
-  levelCompletePanel: {fileID: 0}
-  money: 0
+  displayedMoney: 0
+  exactMoney: 0
+  moneyPerFullClean: 100
   completeAt: 0.9
 --- !u!4 &824750213
 Transform:
@@ -1575,7 +1582,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 823890846}
         m_TargetAssemblyTypeName: UIController, Assembly-CSharp
         m_MethodName: CloseShop
         m_Mode: 1
@@ -1670,7 +1677,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 823890846}
         m_TargetAssemblyTypeName: UIController, Assembly-CSharp
         m_MethodName: OpenShop
         m_Mode: 1
@@ -1752,6 +1759,10 @@ MonoBehaviour:
   mainCamera: {fileID: 519420031}
   painter: {fileID: 1216456766}
   gameManager: {fileID: 824750212}
+  spacing: 0.02
+  minMoveDistance: 0.001
+  goodMoveDistance: 0.12
+  maxFactor: 0.25
 --- !u!4 &1083433929
 Transform:
   m_ObjectHideFlags: 0
@@ -2207,6 +2218,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 06becbd061c504bc9a97de1504294856, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelManager
+  currentLevel: 0
+  levelObjects: []
 --- !u!4 &1147801525
 Transform:
   m_ObjectHideFlags: 0
@@ -2407,7 +2420,10 @@ MonoBehaviour:
   brushTexture: {fileID: 2800000, guid: 86905bb946fd146658fde3b2125c56e2, type: 3}
   textureSize: 1024
   brushSize: 0.08
-  brushStrength: 0.08
+  brushStrength: 0.03
+  alphaThreshold: 0.1
+  dirtThreshold: 1
+  dirtTexture: {fileID: 2800000, guid: ad53ba32e50e74f41a031c5b7e8bac7d, type: 3}
 --- !u!1 &1277496709
 GameObject:
   m_ObjectHideFlags: 0
@@ -3112,81 +3128,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1569585112}
   m_CullTransparentMesh: 1
---- !u!1 &1600456332
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1600456333}
-  - component: {fileID: 1600456335}
-  - component: {fileID: 1600456334}
-  m_Layer: 5
-  m_Name: Handle
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1600456333
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1600456332}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1710654567}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 20, y: 0}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1600456334
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1600456332}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &1600456335
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1600456332}
-  m_CullTransparentMesh: 1
 --- !u!1 &1710654566
 GameObject:
   m_ObjectHideFlags: 0
@@ -3214,8 +3155,7 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1600456333}
+  m_Children: []
   m_Father: {fileID: 146360461}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -3431,10 +3371,10 @@ SceneRoots:
   - {fileID: 519420032}
   - {fileID: 619394802}
   - {fileID: 1216456765}
-  - {fileID: 1083433929}
   - {fileID: 1277496713}
   - {fileID: 189140105}
   - {fileID: 823890845}
   - {fileID: 1147801525}
   - {fileID: 68329906}
   - {fileID: 824750213}
+  - {fileID: 1083433929}
