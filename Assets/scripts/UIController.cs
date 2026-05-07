@@ -66,12 +66,30 @@ public class UIController : MonoBehaviour
     private void Start()
     {
         shopPanelRect = shopPanel.GetComponent<RectTransform>();
-        closedPosition = new Vector2(0, -shopPanelRect.rect.height - 200);
+
+        Canvas.ForceUpdateCanvases();
+
+        RectTransform parentRect = shopPanelRect.parent as RectTransform;
+
+        float targetHeight = parentRect.rect.height * 0.896f;
+        float targetWidth = parentRect.rect.width * 0.815f;
+
+        shopPanelRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, targetWidth);
+        shopPanelRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, targetHeight);
+
+        Canvas.ForceUpdateCanvases();
+
+        openPosition = Vector2.zero;
+        closedPosition = new Vector2(0, -shopPanelRect.rect.height);
+
         shopPanelRect.anchoredPosition = closedPosition;
+
         greyGroup = greyShopPanel.GetComponent<CanvasGroup>();
         greyPanelButton = greyShopPanel.GetComponent<Button>();
         greyPanelImage = greyShopPanel.GetComponent<Image>();
+
         GreyShopPanelOpacity(0f);
+
         greyGroup.blocksRaycasts = false;
         greyGroup.interactable = false;
         greyPanelButton.interactable = false;
