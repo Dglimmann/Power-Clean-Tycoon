@@ -13,17 +13,20 @@ public class RevealMaskPainter : MonoBehaviour
 
     [Header("Valid Area")]
     [SerializeField] private float alphaThreshold = 0.1f;
-    [SerializeField] private float dirtThreshold = 1f;
+    [SerializeField] private float dirtThreshold = 0.1f;
 
     private Texture2D maskTexture;
     [SerializeField] private Texture2D dirtTexture;
     private Rect spriteRect;
     private Bounds spriteBounds;
+
+    //private bool[] validPixels;
     private bool[] paintablePixels;
     private float[] progressWeights;
-    private float totalProgressWeight;
+
     private float totalCleanValue;
 
+    //private int totalPixelCount;
 
     public float CleanPercent { get; private set; }
 
@@ -43,14 +46,13 @@ public class RevealMaskPainter : MonoBehaviour
         maskTexture.wrapMode = TextureWrapMode.Clamp;
         maskTexture.filterMode = FilterMode.Bilinear;
 
-        paintablePixels = new bool[textureSize * textureSize];
-        progressWeights = new float[textureSize * textureSize];
-        totalProgressWeight = 0f;
+        validPixels = new bool[textureSize * textureSize];
 
         Color[] maskPixels = new Color[textureSize * textureSize];
 
         Texture2D sourceTexture = sprite.texture;
 
+        totalPixelCount = 0;
 
         for (int y = 0; y < textureSize; y++)
         {
@@ -65,27 +67,31 @@ public class RevealMaskPainter : MonoBehaviour
                 Color sourcePixel = sourceTexture.GetPixel(sourceX, sourceY);
                 Color dirtPixel = dirtTexture.GetPixel(sourceX, sourceY);
 
-
                 int index = y * textureSize + x;
-                maskPixels[index] = Color.black;
 
                 float difference = 
                 Mathf.Abs(sourcePixel.r - dirtPixel.r) +
                 Mathf.Abs(sourcePixel.g - dirtPixel.g) +
                 Mathf.Abs(sourcePixel.b - dirtPixel.b);
 
-                bool isPaintable = sourcePixel.a > alphaThreshold;
+                bool isDirtPixel = difference > dirtThreshold;
+                bool isObjectPixel = sourcePixel.a > alphaThreshold;
+                bool isValid = isDirtPixel && isObjectPixel;
 
-                float weight = Mathf.InverseLerp(dirtThreshold, 3f, difference);
-                weight = Mathf.SmoothStep(0f, 1f, weight);
+                validPixels[index] = isValid;
 
-                paintablePixels[index] = isPaintable;
-                progressWeights[index] = isPaintable ? weight : 0f;
-                totalProgressWeight += progressWeights[index];
-
+                if (isValid)
+                {
+                    maskPixels[index] = Color.black;
+                    totalPixelCount++;
+                }
+                else
+                {
+                    maskPixels[index] = Color.black;
+                }
             }
         }
-        Debug.Log($"Total Progress Weight: {totalProgressWeight}");
+
         maskTexture.SetPixels(maskPixels);
         maskTexture.Apply();
 
@@ -95,6 +101,8 @@ public class RevealMaskPainter : MonoBehaviour
 
         totalCleanValue = 0f;
         CleanPercent = 0f;
+
+        Debug.Log($"Total dirty valid pixels: {totalPixelCount}");
     }
 
     public void PaintWorldPosition(Vector2 worldPos, float movementFactor)
@@ -134,7 +142,7 @@ public class RevealMaskPainter : MonoBehaviour
 
                 int index = py * textureSize + px;
 
-                if (!paintablePixels[index])
+                if (!validPixels[index])
                     continue;
 
                 float bx = (x + half) / (float)brushPixelSize;
@@ -163,8 +171,8 @@ public class RevealMaskPainter : MonoBehaviour
         {
             maskTexture.Apply();
 
-            if (totalProgressWeight > 0)
-                CleanPercent = Mathf.Clamp01(totalCleanValue / totalProgressWeight);
+            if (totalPixelCount > 0)
+                CleanPercent = totalCleanValue / totalPixelCount;
             else
                 CleanPercent = 1f;
         }
